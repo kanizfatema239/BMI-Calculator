@@ -1,0 +1,11 @@
+body {
+    background-image: url('kona.jpeg');
+    background-size: cover;      
+    background-repeat: no-repeat; 
+    background-position: center;  
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+}
